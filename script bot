@@ -1,0 +1,45 @@
+getgenv().ExunysDeveloperAimbot = {
+	DeveloperSettings = {
+		UpdateMode = "RenderStepped", -- Mantém o FOV colado no cursor em tempo real
+		TeamCheckOption = "TeamColor",
+		RainbowSpeed = 1
+	},
+
+	Settings = {
+		Enabled = true,
+
+		TeamCheck = false,
+		AliveCheck = true, -- Troca de alvo assim que o atual morre
+		WallCheck = true, 
+
+		OffsetToMoveDirection = true, -- Corrige o ângulo baseando-se no movimento do inimigo
+		OffsetIncrement = 15, 
+
+		Sensitivity = 0.05, -- Suaviza a trava para não errar o "Corte Dimensional"
+		Sensitivity2 = 4.0, 
+
+		LockMode = 1, 
+		LockPart = "HumanoidRootPart", -- Centro do corpo (ideal para combos de Fruit)
+
+		TriggerKey = Enum.UserInputType.MouseButton2,
+		Toggle = true -- Clique uma vez para ligar e o círculo seguirá seu mouse travando nos alvos
+	},
+
+	FOVSettings = {
+		Enabled = true,
+		Visible = true, -- O círculo que você pediu em volta do cursor
+
+		Radius = 130, -- Tamanho do círculo no cursor
+		NumSides = 90, -- Círculo mais suave/redondo
+
+		Thickness = 2, -- Linha um pouco mais grossa para visibilidade
+		Transparency = 0.6,
+		Filled = false,
+
+		RainbowColor = false,
+		RainbowOutlineColor = false,
+		Color = Color3.fromRGB(170, 0, 255), -- Cor Roxa (Dark Fruit)
+		OutlineColor = Color3.fromRGB(0, 0, 0),
+		LockedColor = Color3.fromRGB(255, 255, 255) -- Fica branco quando trava no inimigo
+	}
+}
